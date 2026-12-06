@@ -1,0 +1,25 @@
+info:
+  name: create customer
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:3000/customers
+  body:
+    type: json
+    data: |-
+      {
+        "email": "test123@example.com",
+        "firstName": "Test",
+        "lastName": "Test",
+        "phone": "+19053519366"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

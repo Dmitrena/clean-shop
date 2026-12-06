@@ -1,0 +1,15 @@
+info:
+  name: delete customer
+  type: http
+  seq: 7
+
+http:
+  method: DELETE
+  url: http://localhost:3000/customers/1f8a0526-96fb-447d-b9bf-795559227d64
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
