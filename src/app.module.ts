@@ -5,6 +5,7 @@ import { DrizzleModule } from './shared/infrastructure/db/postgres/drizzle.modul
 import { CqrsModule } from '@nestjs/cqrs';
 import { ProductModule } from './product/product.module';
 import { CustomerModule } from './customers/customer.module';
+import { OrderModule } from './order/order.module';
 
 @Module({
   imports: [
@@ -14,6 +15,7 @@ import { CustomerModule } from './customers/customer.module';
     MongoModule,
     DrizzleModule,
     CustomerModule,
+    OrderModule,
   ],
   controllers: [],
   providers: [],
